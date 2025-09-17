@@ -1,0 +1,250 @@
+/* Skills and Achievements side by side */
+.skills-achievements-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  margin: 36px auto 0 auto;
+  width: 100%;
+  max-width: 1000px;
+}
+.skills-section, .achievements-section {
+  flex: 1 1 320px;
+  min-width: 300px;
+  max-width: 420px;
+  box-sizing: border-box;
+}
+.achievements-section {
+  background: linear-gradient(120deg, #8e2de2cc 60%, #FFD700cc 100%);
+  border-radius: 24px;
+  box-shadow: 0 6px 32px 0 rgba(142,45,226,0.12);
+  padding: 24px 0 32px 0;
+  text-align: center;
+  color: #fff;
+  backdrop-filter: blur(2px);
+  position: relative;
+}
+.achievement-list {
+  list-style: disc inside;
+  margin: 18px auto 0 auto;
+  padding: 0 24px;
+  text-align: left;
+  font-size: 1.08rem;
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+.achievement-list li {
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 8px #8e2de2, 0 0 2px #FFD700;
+}
+.achievement-subheading {
+  margin-top: 18px;
+  color: #FFD700;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 8px #8e2de2, 0 0 2px #FFD700;
+}
+.label {
+  color: #8e2de2;
+  font-weight: bold;
+}
+.contact-info p label {
+  color: #8e2de2;
+  font-weight: bold;
+}
+/* Skills section styling */
+.skills-section {
+  margin: 36px auto 0 auto;
+  text-align: center;
+  padding: 24px 0 32px 0;
+  background: linear-gradient(120deg, #FFD700cc 60%, #B22222cc 100%);
+  border-radius: 24px;
+  box-shadow: 0 6px 32px 0 rgba(178,34,34,0.18);
+  max-width: 480px;
+  backdrop-filter: blur(2px);
+  position: relative;
+}
+.skill-sheet {
+  list-style: none;
+  padding: 0;
+  margin: 18px auto 0 auto;
+  display: inline-block;
+  background: transparent;
+  border-radius: 14px;
+  font-size: 1.15rem;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: none;
+}
+.skill-sheet li {
+  padding: 12px 36px;
+  border-bottom: 1px solid #fff3;
+  text-shadow: 1px 1px 8px #B22222, 0 0 2px #FFD700;
+  transition: background 0.2s, color 0.2s;
+}
+.skill-sheet li:last-child {
+  border-bottom: none;
+}
+.skill-sheet li:hover {
+  background: rgba(255,255,255,0.10);
+  color: #FFD700;
+}
+.contact-info {
+  background: rgba(255,255,255,0.95);
+  padding: 18px 32px;
+  border-radius: 14px;
+  margin: 24px auto 0 auto;
+  box-shadow: 0 2px 12px rgba(142,45,226,0.10);
+  display: inline-block;
+}
+
+.contact-info a {
+  font-weight: bold;
+  background: linear-gradient(90deg, #8e2de2 0%, #FFD700 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-decoration: underline wavy #FFD700;
+  transition: text-shadow 0.2s;
+}
+
+.contact-info a:hover {
+  text-shadow: 0 2px 8px #8e2de2, 0 0 2px #FFD700;
+  text-decoration: underline wavy #8e2de2;
+}
+img:hover {
+  transform: scale(1.08) rotate(1deg);
+  box-shadow: 0 0 32px #FFD700, 0 0 40px #B22222;
+}
+iframe:hover {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="2,2 30,16 18,18 16,30" fill="%238e2de2" stroke="%23FFD700" stroke-width="2"/></svg>') 2 2, pointer;
+}
+/* Custom purple cursor for links and interactive elements */
+a, button, input[type="submit"], input[type="button"], .section-heading:hover {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="2,2 30,16 18,18 16,30" fill="%238e2de2" stroke="%23FFD700" stroke-width="2"/></svg>') 2 2, pointer;
+}
+
+
+/* Section headings for image and video */
+.section-heading {
+  margin-top: 32px;
+  color: #fff;
+  text-shadow: 2px 2px 8px #B22222, 0 0 2px #FFD700;
+  font-size: 2rem;
+  font-weight: bold;
+  display: inline-block;
+}
+
+header {
+  width: 100%;
+  background: linear-gradient(90deg, #8e2de2 0%, #ffb347 100%);
+  padding: 24px 0 12px 0;
+  border-radius: 0 0 32px 32px;
+  box-shadow: 0 4px 24px rgba(142,45,226,0.2);
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body {
+  background: linear-gradient(135deg, #FFD700 60%, #B22222 100%);
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="2,2 30,16 18,18 16,30" fill="%238e2de2" stroke="%23FFD700" stroke-width="2"/></svg>') 2 2, auto;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Center all content in the middle of the page */
+.center-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+h1 {
+  background: linear-gradient(90deg, #FFD700 40%, #B22222 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-shadow:
+    2px 2px 8px #fff,
+    0 0 2px #FFD700,
+    0 0 8px #B22222;
+  -webkit-text-stroke: 1.5px #fff;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+img {
+  border: 4px solid #FFD700;
+  box-shadow: 0 0 20px #B22222;
+  border-radius: 12px;
+  display: block;
+  margin: 16px auto;
+  transition: transform 0.4s cubic-bezier(.4,2,.6,1), box-shadow 0.4s;
+}
+
+
+
+iframe {
+  border: 4px solid #B22222;
+  box-shadow: 0 0 20px #FFD700;
+  border-radius: 12px;
+  display: block;
+  margin: 16px auto;
+  transition: transform 0.4s cubic-bezier(.4,2,.6,1), box-shadow 0.4s;
+}
+
+iframe:hover {
+  transform: scale(1.08) rotate(1deg);
+  box-shadow: 0 0 32px #FFD700, 0 0 40px #B22222;
+}
+
+img:hover {
+  animation: float 1.5s ease-in-out;
+}
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px) scale(1.05);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+
+p {
+  color: #B22222;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 600px;
+}
+
+img {
+  border: 4px solid #FFD700;
+  box-shadow: 0 0 20px #B22222;
+  border-radius: 12px;
+  display: block;
+  margin: 16px auto;
+}
+
+iframe {
+  border: 4px solid #B22222;
+  box-shadow: 0 0 20px #FFD700;
+  border-radius: 12px;
+  display: block;
+  margin: 16px auto;
+}
